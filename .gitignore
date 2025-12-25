@@ -1,0 +1,69 @@
+# Environment files
+.env
+.env.local
+.env.production
+.env.development
+
+# API Keys and secrets
+*.key
+*.pem
+config/secrets.php
+
+# Dependencies
+node_modules/
+vendor/
+
+# Database files
+*.sqlite
+*.db
+database.sqlite
+
+# Build outputs
+build/
+dist/
+public/build/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Laravel specific
+storage/
+bootstrap/cache/
+.phpunit.result.cache
+
+# React specific
+.eslintcache
+
+# Temporary files
+tmp/
+temp/
